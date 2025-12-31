@@ -1,5 +1,3 @@
-# Welcome to the UsersSystem wiki!
-
 ## Implementation workflow
 ### 1 - Create a branch
 You need to create a branch using the following pattern: <br>
